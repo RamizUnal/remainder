@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "A function that draws the alphabet"
+type: software
+authors:
+  - family-names: "Ünal"
+    given-names: "Ramiz Arda"
+version: 1.0.0
+date-released: 2026-12-30
+license: MIT
+url: "https://ramizunal.com/remainder"
+repository-code: "https://github.com/RamizUnal/remainder"
+abstract: >-
+  A function with one 91-digit constant that draws the capital letters A to Z,
+  with a computer-assisted proof in exact integer arithmetic.
